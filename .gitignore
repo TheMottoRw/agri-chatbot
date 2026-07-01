@@ -1,0 +1,104 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.toml
+.cache
+.pytest_cache/
+.noscript
+.coveragerc
+.conftest.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Machine Learning & Data Science Specifics
+# ==========================================
+
+# Compressed Archive Files
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# Datasets and Large Data Files
+*.csv
+*.tsv
+*.json
+*.parquet
+*.feather
+*.hdf5
+*.h5
+*.xls
+*.xlsx
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Common Data/Dataset Directory Names
+data/
+datasets/
+raw_data/
+processed_data/
+inputs/
+outputs/
+
+# Model Checkpoints and Weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pb
+*.tflite
+*.model
+*.weights
+checkpoints/
+models/
+runs/
+logs/
+archive
