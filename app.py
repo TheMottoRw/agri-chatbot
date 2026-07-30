@@ -1,4 +1,4 @@
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, render_template
 from flask_cors import CORS
 import numpy as np
 from PIL import Image
@@ -42,8 +42,11 @@ def predict_agent():
     return jsonify(result)
 
 @app.route("/")
-def home():
-    return "Agentic AI Potato System Running"
+def index():
+    return render_template(
+        "index.html"
+    )
+
 
 if __name__ == "__main__":
     app.run(debug=True)
